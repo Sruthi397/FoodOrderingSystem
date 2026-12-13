@@ -5,6 +5,7 @@ Users can place orders, track order status, and view expected delivery time.
 The system also provides a budget-based food search feature to help customers find meals within their budget.
 The Food Ordering System is developed using React for the frontend and Spring Boot for the backend.
 The application uses MySQL to store user details, food information, cart items, and order details.
+
 SYSTEM ARCHITECTURE:
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/f1e61024-ed7f-430f-9608-d279e06c6270" />
